@@ -12,6 +12,7 @@ url: "https://nlrb.andrewjoung.com/"
 repository-code: "https://github.com/anjoung/nlrb-stats"
 license: CC-BY-4.0
 version: 1.0.0
+doi: 10.5281/zenodo.25313333
 keywords:
   - National Labor Relations Board
   - NLRB
