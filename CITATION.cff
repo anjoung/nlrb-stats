@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
 title: "NLRB Stats Archive: statistical tables from the NLRB Annual Reports, fiscal years 1936–2009"
-abstract: "Statistical tables from the annual reports of the U.S. National Labor Relations Board, fiscal years 1936 to 2009, transcribed from the scanned reports into machine-readable data: 2,802 tables, each with a CSV file and the image of its source page, plus 851 charts and maps shown as images. The tables cover the Board's casework, such as unfair labor practice charges, representation elections, and remedies. Two bulk files hold every table cell in long form."
+abstract: "Statistical tables from the annual reports of the U.S. National Labor Relations Board, fiscal years 1936 to 2009, transcribed from the scanned reports into machine-readable data: 2,802 tables, each with a CSV file and the image of its source page, plus 851 charts and maps shown as images. The tables cover the Board's casework, such as unfair labor practice charges, representation elections, and remedies. Two bulk files hold the table cells in long form, except for 24 tables that come only as separate CSV files."
 authors:
   - family-names: Joung
     given-names: Andrew
