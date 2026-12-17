@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "NLRB Stats Archive: statistical tables from the NLRB Annual Reports, fiscal years 1936–2009"
+abstract: "Statistical tables from the annual reports of the U.S. National Labor Relations Board, fiscal years 1936 to 2009, transcribed from the scanned reports into machine-readable data: 2,802 tables, each with a CSV file and the image of its source page, plus 851 charts and maps shown as images. The tables cover the Board's casework, such as unfair labor practice charges, representation elections, and remedies. Two bulk files hold every table cell in long form."
+authors:
+  - family-names: Joung
+    given-names: Andrew
+    orcid: "https://orcid.org/0000-0003-0325-8384"
+    website: "https://andrewjoung.com"
+url: "https://nlrb.andrewjoung.com/"
+repository-code: "https://github.com/anjoung/nlrb-stats"
+license: CC-BY-4.0
+version: 1.0.0
+keywords:
+  - National Labor Relations Board
+  - NLRB
+  - labor unions
+  - union elections
+  - unfair labor practices
+  - labor history

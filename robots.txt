@@ -1,0 +1,12 @@
+# robots.txt for nlrb.andrewjoung.com
+#
+# Open data. Every crawler is welcome, including those that collect pages to train AI models.
+
+# Shared AI-training preference token: training use is allowed
+User-agent: __usage_ai-training
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://nlrb.andrewjoung.com/sitemap.xml

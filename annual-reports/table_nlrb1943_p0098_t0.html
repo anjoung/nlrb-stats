@@ -9,16 +9,16 @@
 <title>Disposition of unfair labor practice cases closed during the fiscal years 1940–43, by method and stage — NLRB FY1943</title>
 <style>
 :root {
-  --border: #d0d0d0; --header-bg: #1f2d3d; --zebra: #f6f8fa;
-  --accent: #0a58ca; --muted: #555;
+  --border: #e2dac8; --header-bg: #2b2825; --zebra: #f1ebda;
+  --accent: #2b2825; --muted: #6b6358;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0; padding: 1rem 1.25rem 3rem;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-size: 14px; color: #1a1a1a; line-height: 1.45;
+  font-size: 14px; color: #2b2825; background: #fbf8f0; line-height: 1.45;
 }
-a { color: var(--accent); }
+a { color: var(--accent); text-underline-offset: 2px; text-decoration-color: rgba(43, 40, 37, 0.35); }
 /* Centered content column + slim site masthead (present on every page). */
 .wrap { max-width: 72rem; margin: 0 auto; }
 .site-head { display: flex; justify-content: space-between; align-items: baseline;
@@ -43,7 +43,7 @@ ul.cards { list-style: none; padding: 0; margin: 0.5rem 0;
   display: flex; flex-wrap: wrap; gap: 0.5rem; }
 ul.cards li a {
   display: inline-block; padding: 0.45rem 0.85rem; border: 1px solid var(--border);
-  border-radius: 6px; text-decoration: none; background: #fff;
+  border-radius: 6px; text-decoration: none; background: #fbf8f0;
 }
 ul.cards li a:hover { background: var(--zebra); border-color: var(--accent); }
 
@@ -53,10 +53,10 @@ table.listing th, table.listing td {
   vertical-align: top;
 }
 table.listing thead th {
-  background: var(--header-bg); color: #fff; cursor: pointer; user-select: none;
+  background: var(--header-bg); color: #fbf8f0; cursor: pointer; user-select: none;
   white-space: nowrap; position: sticky; top: 0; z-index: 2;
 }
-table.listing thead th:hover { background: #2c3e50; }
+table.listing thead th:hover { background: #6b6358; }
 table.listing thead th .arrow { opacity: 0.5; font-size: 10px; margin-left: 4px; }
 table.listing tbody tr:nth-child(even) { background: var(--zebra); }
 
@@ -67,13 +67,13 @@ table.listing tbody tr:nth-child(even) { background: var(--zebra); }
 .grid-wrap { overflow-x: auto; margin: 0.75rem 0 1.25rem; }
 table.grid { border-collapse: collapse; min-width: 100%; font-size: 13px; }
 table.grid thead th {
-  position: sticky; top: 0; z-index: 2; background: var(--header-bg); color: #fff;
+  position: sticky; top: 0; z-index: 2; background: var(--header-bg); color: #fbf8f0;
   text-align: left; padding: 6px 9px; white-space: nowrap;
   border: 1px solid var(--header-bg);
 }
 table.grid tbody th.stub {
   text-align: left; padding: 4px 9px; border: 1px solid var(--border);
-  font-weight: 500; background: #fbfcfd; vertical-align: top;
+  font-weight: 500; background: #fbf8f0; vertical-align: top;
   max-width: 26rem; overflow-wrap: anywhere; position: sticky; left: 0;
 }
 table.grid tbody td {
@@ -103,7 +103,7 @@ p.spans-note { color: var(--muted); font-size: 12.5px; margin: 0 0 0.5rem; }
   border: 1px solid var(--border); border-radius: 6px; margin: 0.25rem 0 0.5rem; }
 #search-results { margin: 0.5rem 0; }
 #search-results ul { list-style: none; padding: 0; margin: 0; }
-#search-results li { padding: 4px 0; border-bottom: 1px solid #eee; }
+#search-results li { padding: 4px 0; border-bottom: 1px solid #e2dac8; }
 #search-results .hint { color: var(--muted); font-size: 12.5px; }
 .foot { margin-top: 2rem; color: var(--muted); font-size: 11.5px; }
 /* Per-table CSV download link (table pages) + bulk download list (landing). */
@@ -115,12 +115,12 @@ h3 { font-size: 1rem; margin: 1.1rem 0 0.25rem; }
 ul.link-list { margin: 0.4rem 0 1.25rem; padding-left: 1.2rem; }
 ul.link-list li { margin: 0.3rem 0; }
 /* v2: footnotes, the arithmetic line, the reader's notes */
-ol.footnotes { font-size: 12.5px; color: #333; margin: 0 0 1rem; padding-left: 1.4rem; }
+ol.footnotes { font-size: 12.5px; color: #2b2825; margin: 0 0 1rem; padding-left: 1.4rem; }
 p.check { font-size: 12.5px; color: var(--muted); margin: 0 0 0.6rem; }
-p.check b { color: #1a1a1a; font-weight: 600; }
+p.check b { color: #2b2825; font-weight: 600; }
 details.notes { font-size: 12.5px; margin: 0 0 1rem; }
 details.notes summary { cursor: pointer; color: var(--accent); }
-details.notes p { margin: 0.3rem 0 0.3rem 1rem; color: #333; }
+details.notes p { margin: 0.3rem 0 0.3rem 1rem; color: #2b2825; }
 h2.page-break { font-size: 0.95rem; color: var(--muted); margin: 1rem 0 0.2rem; }
 </style>
 </head>
@@ -188,7 +188,7 @@ Every column of counts was checked against its printed total and all four years 
 <figcaption>Source: NLRB Annual Report FY1943, p. 98.</figcaption>
 </figure>
 
-<p class="foot">Source data: U.S. NLRB Annual Reports (public domain). Reconstruction by NLRB Stats Archive. Read by claude-opus-5 (effort max, prompt extract_v1) from the 300-dpi scan; stitched by page. Updated October 2026.</p>
+<p class="foot">Source data: U.S. NLRB Annual Reports (public domain). Reconstruction by <a href="https://andrewjoung.com">Andrew Joung</a>, NLRB Stats Archive. Read by claude-opus-5 (effort max, prompt extract_v1) from the 300-dpi scan; stitched by page. Updated October 2026. Data licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 </div>
 </body>
 </html>
